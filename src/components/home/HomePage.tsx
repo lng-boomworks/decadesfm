@@ -30,7 +30,7 @@ export function HomePage() {
             <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-stretch">
               <FadeIn>
                 <span className="inline-flex items-center gap-2 px-3 py-1 rounded-lg glass text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-6">
-                  Broadcasting worldwide · 24/7
+                  Broadcasting worldwide from Spain · 24/7
                 </span>
                 <h1 className="mb-6">
                   The Soundtrack<br />of Your Life Starts Here
@@ -53,9 +53,23 @@ export function HomePage() {
         </section>
 
         {/* 2. Status / featured content strip */}
-        <section className="pb-16 md:pb-20">
+        <section className="pb-12 md:pb-14">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <FadeIn><StatusStrip /></FadeIn>
+          </div>
+        </section>
+
+        {/* Advertise - pitch to Spanish businesses */}
+        <section className="pb-12 md:pb-14">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <FadeIn>
+              <div className="glow-card mx-auto max-w-3xl p-6 md:p-8 text-center" style={{ ["--accent" as string]: "var(--color-gold)" }}>
+                <span className="block text-[12px] font-semibold uppercase tracking-[0.2em] mb-3 text-gold">Advertise with us</span>
+                <h2 className="text-2xl md:text-3xl">
+                  Bring your Spanish business to the world stage with Decades Worldwide Radio
+                </h2>
+              </div>
+            </FadeIn>
           </div>
         </section>
 
