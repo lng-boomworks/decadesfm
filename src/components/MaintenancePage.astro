@@ -1,0 +1,61 @@
+---
+// Static, self-contained maintenance screen. Rendered site-wide by Base.astro
+// when MAINTENANCE_MODE is on (see src/utils/site.ts). No JS / hydration needed.
+import { withBase } from '../utils/url';
+import { EMAIL } from '../utils/site';
+---
+
+<main class="min-h-screen flex flex-col items-center justify-center text-center px-6 py-16">
+  <div class="glow-card max-w-xl w-full p-8 md:p-12" style="--accent: var(--color-blue);">
+    <img
+      src={withBase('/images/logo.webp')}
+      alt="Decades Worldwide Radio"
+      class="h-16 md:h-20 w-auto mx-auto mb-8"
+    />
+
+    <span class="inline-flex items-center gap-2 px-3 py-1 rounded-lg glass text-xs font-semibold uppercase tracking-[0.2em] text-gold mb-6">
+      <span class="pulse-dot" aria-hidden="true"></span>
+      Maintenance in progress
+    </span>
+
+    <h1 class="text-4xl md:text-5xl mb-5">We&rsquo;ll be right back</h1>
+
+    <p class="text-lg text-muted mb-8 mx-auto max-w-md">
+      We&rsquo;re carrying out some scheduled maintenance to improve your
+      listening experience. Decades Worldwide Radio will be back on air
+      shortly &mdash; thank you for your patience.
+    </p>
+
+    <a
+      href={`mailto:${EMAIL}`}
+      class="text-sm font-semibold hover:underline"
+      style="color: var(--color-blue);"
+    >
+      Need us in the meantime? {EMAIL}
+    </a>
+  </div>
+
+  <p class="text-xs text-muted mt-8 uppercase tracking-[0.2em]">
+    Decades Worldwide Radio
+  </p>
+</main>
+
+<style>
+  .pulse-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 9999px;
+    background: var(--color-gold);
+    box-shadow: 0 0 8px var(--color-gold);
+    animation: pulse 1.8s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.35; transform: scale(0.7); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .pulse-dot { animation: none; }
+  }
+</style>

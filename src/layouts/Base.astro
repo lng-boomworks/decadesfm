@@ -3,6 +3,8 @@ import '../styles/global.css';
 import { withBase } from '../utils/url';
 import { ClientRouter } from 'astro:transitions';
 import { MiniPlayer } from '../components/MiniPlayer';
+import { MAINTENANCE_MODE } from '../utils/site';
+import MaintenancePage from '../components/MaintenancePage.astro';
 
 interface Props {
   title: string;
@@ -30,9 +32,9 @@ const ogImageURL = new URL(ogImage, Astro.site);
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#020816" />
-    <title>{title}</title>
+    <title>{MAINTENANCE_MODE ? 'Under Maintenance - Decades Worldwide Radio' : title}</title>
     <meta name="description" content={description} />
-    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    {(noindex || MAINTENANCE_MODE) && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={canonicalURL} />
 
     <!-- Open Graph -->
@@ -85,7 +87,13 @@ const ogImageURL = new URL(ogImage, Astro.site);
     <slot name="head" />
   </head>
   <body class="min-h-screen flex flex-col bg-background text-foreground">
-    <slot />
-    <MiniPlayer client:load transition:persist="mini-player" />
+    {MAINTENANCE_MODE ? (
+      <MaintenancePage />
+    ) : (
+      <>
+        <slot />
+        <MiniPlayer client:load transition:persist="mini-player" />
+      </>
+    )}
   </body>
 </html>

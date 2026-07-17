@@ -1,6 +1,12 @@
 // Shared site data for Decades Worldwide Radio.
 // Edit these in one place - components read from here.
 
+// MAINTENANCE SWITCH.
+// Set to true, then commit + push, to take the WHOLE site offline: every route
+// renders the maintenance screen (src/components/MaintenancePage.astro) instead
+// of its normal content. Set back to false and redeploy to bring the site back.
+export const MAINTENANCE_MODE = true;
+
 // Direct Citrus3 audio stream (HTTPS, AAC) - played inline via HTML5 <audio>.
 export const STREAM_DIRECT_URL = "https://s6.citrus3.com:2020/11066/stream";
 // Public Citrus3 player page - fallback "open in new tab" if inline playback fails.
