@@ -5,7 +5,7 @@
 // Set to true, then commit + push, to take the WHOLE site offline: every route
 // renders the maintenance screen (src/components/MaintenancePage.astro) instead
 // of its normal content. Set back to false and redeploy to bring the site back.
-export const MAINTENANCE_MODE = true;
+export const MAINTENANCE_MODE = false;
 
 // Direct Citrus3 audio stream (HTTPS, AAC) - played inline via HTML5 <audio>.
 export const STREAM_DIRECT_URL = "https://s6.citrus3.com:2020/11066/stream";
