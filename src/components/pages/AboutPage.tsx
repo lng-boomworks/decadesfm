@@ -81,7 +81,8 @@ export function AboutPage() {
           </div>
         </section>
 
-        {/* Listen anywhere */}
+        {/* HIDDEN (Listen anywhere + Join thousands sections) - restore from git history if needed
+        
         <section className="py-16 md:py-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <FadeIn>
@@ -112,6 +113,7 @@ export function AboutPage() {
             </FadeIn>
           </div>
         </section>
+        */}
       </main>
       <Footer />
     </>

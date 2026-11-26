@@ -16,7 +16,7 @@ const features = [
   { icon: Radio, title: "Live 24/7 in HD", desc: "Crystal-clear 320kbps streaming, around the clock. The music never stops.", ctaLabel: "Listen Live", onClick: () => radio.toggle(), tint: "var(--color-red)" },
   { icon: Mic2, title: "Real Presenters", desc: "Human-hosted shows from voices who live and breathe this music - not an algorithm.", ctaLabel: "Meet the team", href: "/shows", tint: "var(--color-pink)" },
   { icon: Disc3, title: "Five Decades", desc: "From the 60s to today's biggest hits. Tune the era to your mood with the decade browser.", ctaLabel: "Browse decades", href: "/decades", tint: "var(--color-purple)" },
-  { icon: Globe2, title: "Listen Anywhere", desc: "On the web, plus TuneIn, Alexa, Spotify and myTuner. Wherever you are, we're with you.", ctaLabel: "How to listen", href: "/about", tint: "var(--color-green)" },
+  { icon: Globe2, title: "Listen Anywhere", desc: "On the web, plus TuneIn, Spotify and myTuner. Wherever you are, we're with you.", ctaLabel: "How to listen", href: "/about", tint: "var(--color-green)" },
 ];
 
 export function HomePage() {
@@ -59,7 +59,8 @@ export function HomePage() {
           </div>
         </section>
 
-        {/* Advertise - pitch to Spanish businesses */}
+        {/* HIDDEN (advertise + sponsor sections) - restore from git history if needed
+        
         <section className="pb-12 md:pb-14">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <FadeIn>
@@ -73,7 +74,7 @@ export function HomePage() {
           </div>
         </section>
 
-        {/* Sponsor */}
+        
         <section className="pb-8 md:pb-10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <FadeIn className="flex flex-col items-center text-center">
@@ -93,6 +94,8 @@ export function HomePage() {
             </FadeIn>
           </div>
         </section>
+
+        */}
 
         {/* 3. Category grid - five decades */}
         <section className="py-16 md:py-24">

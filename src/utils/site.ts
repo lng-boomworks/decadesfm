@@ -18,7 +18,7 @@ export const SOCIALS = {
 };
 
 // Where the station can be heard (multi-platform distribution).
-export const PLATFORMS = ["TuneIn", "Alexa", "Spotify", "myTuner"];
+export const PLATFORMS = ["TuneIn", "Spotify", "myTuner"];
 
 // Primary navigation, in order. Internal paths are passed through withBase by consumers.
 export const NAV_LINKS = [
